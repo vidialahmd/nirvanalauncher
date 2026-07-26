@@ -1,0 +1,11 @@
+{
+  "version": "1.6.2",
+  "notes": "## Nirvana Launcher v1.6.2\n\n- Perbaikan bug launcher\n- Optimasi performa\n- Peningkatan stabilitas\n- Perbaikan sistem updater",
+  "pub_date": "2026-07-27T00:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "ISI_DENGAN_SELURUH_ISI_FILE_SIG",
+      "url": "https://github.com/USERNAME/NAMA_REPOSITORY/releases/download/v1.6.2/NirvanaLauncher_1.6.2_x64-setup.exe"
+    }
+  }
+}
