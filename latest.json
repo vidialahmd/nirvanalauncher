@@ -4,7 +4,7 @@
   "pub_date": "2026-07-27T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVFUTFhIZGxqZW8yU09GUjIyazI3YzlOM3BrYk1VWVdqbHNjNVQ3eG9NTGt6YVEyekh2VGJ5RGFwWEhOVkFPV04xYnkxeXp6MVNVK0gvR0dMUXI4bThhUlFlbHJ1SlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MTQ3MTYyCWZpbGU6bmlydmFuYS1sYXVuY2hlcl8xLjYuMl94NjRfZW4tVVMubXNpLnppcApVZlhNVm05anJBSDZENWllbEZWOFlNWEJvbkhEb2hqeElRQms4M3daZklNUjQ3R2I3VmFpdzIzaXdMZVUyZkYySVVrdVJJbXBSanVoUmJjYlpDU3NBUT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVFUTFhIZGxqZW5yTHpFdXJqQU9PaTZlU0dWRS84MnpONXNSeUl0YUFTMi83S21KNHJKbmNyMEhRM0lMaUhyd05JTWRwdVlMUlovWGZ1emZXYjdCdlFFeFcxdG5DYkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MTQ3MTYyCWZpbGU6bmlydmFuYS1sYXVuY2hlcl8xLjYuMl94NjQtc2V0dXAubnNpcy56aXAKbTRGc0JpUnRUbnZmK2l5b3AzMmhBeGVIM1VLbm9xSXYzU2lnRWVySnlLNldRNzEyVnZHTWl4QVI0TTFON0FtckxJdkRBMTFGQjR4NjZpYzRnNDVoRHc9PQo=",
       "url": "https://github.com/ahmdalvidi/nirvanalauncher/releases/download/v1.6.2/nirvana-launcher_1.6.2_x64-setup.nsis.zip"
     }
   }
