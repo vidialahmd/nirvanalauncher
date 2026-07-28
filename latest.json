@@ -1,6 +1,6 @@
 {
   "version": "1.6.2",
-  "notes": "## Nirvana Launcher v1.6.2\n\n- [+] Menambahkan Discord Rich Presence (RPC) saat bermain di server\nAktivitas pemain akan otomatis ditampilkan di profil Discord, sehingga pengguna lain dapat melihat bahwa kamu sedang bermain di server melalui PC Launcher\n[+] Add button add server (localhost only[~] Update IP server",
+  "notes": "Nirvana Launcher v1.6.2\n\n- Menambahkan Discord Rich Presence (RPC) saat bermain di server\nAktivitas pemain akan otomatis ditampilkan di profil Discord, sehingga pengguna lain dapat melihat bahwa kamu sedang bermain di server melalui PC Launcher\n Add button add server (localhost only\n Update IP server",
   "pub_date": "2026-07-27T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
