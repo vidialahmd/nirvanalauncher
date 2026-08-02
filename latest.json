@@ -1,11 +1,11 @@
 {
-  "version": "1.6.2",
-  "notes": "Nirvana Launcher v1.6.2\n\n- Menambahkan Discord Rich Presence (RPC) saat bermain di server\nAktivitas pemain akan otomatis ditampilkan di profil Discord, sehingga pengguna lain dapat melihat bahwa kamu sedang bermain di server melalui PC Launcher\n Add button add server (localhost only\n Update IP server",
+  "version": "1.6.3",
+  "notes": "Nirvana Launcher v1.6.3 - Fix Discord Presence(RPC)",
   "pub_date": "2026-07-27T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVFUTFhIZGxqZW5yTHpFdXJqQU9PaTZlU0dWRS84MnpONXNSeUl0YUFTMi83S21KNHJKbmNyMEhRM0lMaUhyd05JTWRwdVlMUlovWGZ1emZXYjdCdlFFeFcxdG5DYkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MTQ3MTYyCWZpbGU6bmlydmFuYS1sYXVuY2hlcl8xLjYuMl94NjQtc2V0dXAubnNpcy56aXAKbTRGc0JpUnRUbnZmK2l5b3AzMmhBeGVIM1VLbm9xSXYzU2lnRWVySnlLNldRNzEyVnZHTWl4QVI0TTFON0FtckxJdkRBMTFGQjR4NjZpYzRnNDVoRHc9PQo=",
-      "url": "https://github.com/ahmdalvidi/nirvanalauncher/releases/download/v1.6.2/nirvana-launcher_1.6.2_x64-setup.nsis.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVFUTFhIZGxqZXJYQXZPNDFXNytSTmpiOW50U3J0U2NyemhxU3A1OXN1VzVKTmxIZTNWTDJ1TFBXdUI1eitWOWt4QkNHUFZOKzVQRGpqdG9TMWZjbFhjQjhxWUlHbUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NjkxMzg5CWZpbGU6bmlydmFuYS1sYXVuY2hlcl8xLjYuM194NjQtc2V0dXAubnNpcy56aXAKU0tPeXdWbGhNdmxUZnM1TGJaamYrYVNzZ3RKRmFud2dDakVNZE8yb3czMmRlUmExdnM5RVJkQzZEQkZWaDA5a21BeWtXUVlMSUgvQUR4TExJdHliQUE9PQo=",
+      "url": "https://github.com/ahmdalvidi/nirvanalauncher/releases/download/v1.6.3/nirvana-launcher_1.6.3_x64-setup.nsis.zip"
     }
   }
 }
